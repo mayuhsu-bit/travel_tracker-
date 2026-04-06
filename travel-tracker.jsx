@@ -1,3 +1,5 @@
+tsx// @ts-nocheck
+
 import { useState, useEffect, useCallback } from "react";
 
 // ─── ICONS ───────────────────────────────────────────────────────────────────
